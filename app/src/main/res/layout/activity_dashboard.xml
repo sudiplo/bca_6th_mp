@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:padding="15dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EDEADE"
+    tools:context=".Dashboard">
+    <Button
+        android:id="@+id/context_menu"
+        android:layout_margin="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_rect_bg"
+        android:text="Context Menu"
+        android:textColor="#0096FF"
+        android:textStyle="bold"
+        android:textSize="11dp"
+        android:backgroundTint="@android:color/transparent"/>
+
+    <Button
+        android:id="@+id/poptext_menu"
+        android:layout_margin="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_rect_bg"
+        android:text="Popup Menu"
+        android:textColor="#0096FF"
+        android:textStyle="bold"
+        android:textSize="11dp"
+        android:backgroundTint="@android:color/transparent"
+        android:onClick="popUp"/>
+    <Button
+        android:layout_margin="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_rect_bg"
+        android:text="E_Chat"
+        android:textColor="#0096FF"
+        android:textStyle="bold"
+        android:textSize="11dp"
+        android:backgroundTint="@android:color/transparent"
+        android:onClick="E_chat"/>
+</LinearLayout>
